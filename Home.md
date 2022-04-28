@@ -9,6 +9,14 @@ command-line tools;
 - Non-bioinformaticians who want to more easily run community-support
 command-line tools.
 
+The key concepts of the BASH Workbench are:
+
+- Each analysis is run in its own folder
+- We keep track of the name, description, and history of a folder by adding a simple 'index'
+- Each 'tool' is a BASH script which is run with a set of user-provided parameters
+- Every tool is run by a 'launcher', which can be used to configure an execution environment (e.g. Docker, SLURM, AWS)
+- The parameters used to run any tool or launcher can be saved and re-used
+
 ## Table of Contents
 
 - [[Getting Started|getting-started]]
