@@ -26,11 +26,23 @@ The BASH Workbench can be run in two different ways:
 - As an interactive "choose-your-own-adventure" style series of menus, or
 - using a command-line interface for each individual command.
 
+## Interactive Mode
+
 To start exploring the interactive menus, simply run the command:
 
 ```#!/bin/bash
 wb
 ```
+
+You will be presented with menu-based interface for organizing your
+data and running new analyses. 
+
+To get the most use from the BASH Workbench, please:
+
+- Read over the [[Key Concepts|Key-Concepts]] of the tool, or
+- Review some of the [[Useful Commands|Useful-Commands]] which it provides.
+
+## Command-Line Mode
 
 The command-line interface for running individual components of the BASH
 Workbench can be run using the same command with additional sub-commands.

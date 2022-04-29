@@ -29,6 +29,7 @@ When entering the parameters for a specific analysis, the user is provided with:
 ## Table of Contents
 
 - [[Getting Started|getting-started]]
+- [[Useful Commands|useful-commands]]
 - [[Background|background]]
 - [[Key Concepts|key-concepts]]
 - [[Developer's Guide|developers-guide]]
