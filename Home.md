@@ -6,7 +6,7 @@ intended to be supported by this approach include:
 which are only a slight modification of ones they have used before;
 - Tool developers who want to make it easier for others to run their
 command-line tools;
-- Non-bioinformaticians who want to more easily run community-support
+- Non-bioinformaticians who want to more easily run community-supported
 command-line tools.
 
 The key concepts of the BASH Workbench are:
@@ -16,6 +16,13 @@ The key concepts of the BASH Workbench are:
 - Each 'tool' is a BASH script which is run with a set of user-provided parameters
 - Every tool is run by a 'launcher', which can be used to configure an execution environment (e.g. Docker, SLURM, AWS)
 - The parameters used to run any tool or launcher can be saved and re-used
+
+When entering the parameters for a specific analysis, the user is provided with:
+
+- Help text describing how to best use the parameter
+- An interactive browser for file system paths
+- Immediate feedback if the value does not match the expected type (string, int, float, bool, etc.)
+- Multi-select menus to choose options from a list
 
 ## Table of Contents
 
