@@ -24,6 +24,8 @@ When entering the parameters for a specific analysis, the user is provided with:
 - Immediate feedback if the value does not match the expected type (string, int, float, bool, etc.)
 - Multi-select menus to choose options from a list
 
+![enter-params](https://user-images.githubusercontent.com/5215560/165967939-9ba3fdda-559f-4372-89ab-0a8dbb4af1e7.gif)
+
 ## Table of Contents
 
 - [[Getting Started|getting-started]]
