@@ -56,6 +56,8 @@ To use the JSON schema, simply start your `config.json` with:
 }
 ```
 
+![json-schema](https://user-images.githubusercontent.com/5215560/166066331-38739fbf-8eb3-4171-b91e-533efe202341.gif)
+
 ### Configuration Syntax
 
 The asset configuration contains three top-level items:
