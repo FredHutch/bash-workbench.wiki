@@ -65,25 +65,24 @@ utilities provided for either:
 - (b) creating a symlink in `<HOME>/repositories/` to a repository which has previously
 been cloned to another location in the filesystem.
 
-### Tools
+### Tools and Launchers
 
-Each tool must consist of (1) a JSON file defining the files and parameters used as input (`config.json`), and (2) an executable script which runs an appropriate analysis based on those inputs (`run.sh`).
-Each of those files are located within a **repository** folder under the `tool/` folder in a subfolder named for the tool.
+Each tool or launcher must consist of (1) a JSON file defining the files and parameters used as input (`config.json`), and (2) an executable script which runs an appropriate analysis based on those inputs (`run.sh`).
+Each of those files are located within a **repository** folder under the `tool/` or `launcher/` folder in a subfolder named for the asset.
 
 ```
 <HOME_FOLDER>/repositories/<REPO_NAME>/._wb/tool/<TOOL_NAME>/config.json
 <HOME_FOLDER>/repositories/<REPO_NAME>/._wb/tool/<TOOL_NAME>/run.sh
 ```
 
-### Launchers
-
-Each launcher must consist of (1) a JSON file defining the files and parameters used as input (`config.json`), and (2) an executable script which invokes the helper script `run_tool`, which invokes the tool's run script while capturing all logs and error messages.
-Each of those files are located within a **repository** folder under the `launcher/` folder in a subfolder named for the launcher.
+or
 
 ```
 <HOME_FOLDER>/repositories/<REPO_NAME>/._wb/launcher/<LAUNCHER_NAME>/config.json
 <HOME_FOLDER>/repositories/<REPO_NAME>/._wb/launcher/<LAUNCHER_NAME>/run.sh
 ```
+
+See [[more details on building tools and launchers|building-tools]].
 
 ### Referencing Tools and Launchers
 

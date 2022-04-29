@@ -32,6 +32,7 @@ When entering the parameters for a specific analysis, the user is provided with:
 - [[Useful Commands|useful-commands]]
 - [[Background|background]]
 - [[Key Concepts|key-concepts]]
+- [[Building Tools|building-tools]]
 - [[Developer's Guide|developers-guide]]
 
 ## Open Source
